@@ -1,0 +1,47 @@
+```
+        // Exif IFD0
+        ExifImageDescription,
+        ExifMake,
+        ExifModel,
+        ExifOrientation,
+
+        // Exif SubIFD
+        ExifExposureTime,
+        ExifFNumber,
+        ExifExposureProgram,
+        ExifIso,
+        ExifVersion,
+        ExifDateTimeOriginal,
+        ExifDateTimeDigitized,
+        ExifComponentsConfiguration,
+        ExifShutterSpeed,
+        ExifAperture,
+        ExifBrightness,
+        ExifExposureBias,
+        ExifMeteringMode,
+        ExifFlash,
+        ExifFocalLength,
+        ExifSubjectLocation,
+        ExifSubSecTimeOriginal,
+        ExifSubSecTimeDigitized,
+        ExifColorSpace,
+        ExifImageWidth,
+        ExifImageHeight,
+        ExifSensingMethod,
+        ExifSceneType,
+        ExifExposureMode,
+        ExifWhiteBalanceMode,
+        ExifFocalLengthIn35,
+        ExifSceneCaptureType,
+        ExifLensSpecification,
+        ExifLensMake,
+        ExifLensModel,
+
+        // Exif GPS
+        GpsLatitudeRef,
+        GpsLatitude,
+        GpsLongitudeRef,
+        GpsLongitude,
+        GpsAltitudeRef,
+        GpsAltitude
+```
