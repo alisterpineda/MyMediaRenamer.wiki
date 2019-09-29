@@ -54,7 +54,7 @@ __Options__
 
 __Options__
 
-* __Name__ :: ENUM[...] :: Name of metadata to look for.
+* __Name__ :: ENUM[...] :: Name of metadata to look for. See [this page](https://github.com/alisterpineda/MyMediaRenamer/wiki/List-of-Possible-Metadata) for a list of supported metadata.
 
 * __UseRaw__ :: BOOL :: If "true", try to get the raw value of the metadata.
 
