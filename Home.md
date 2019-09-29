@@ -5,7 +5,7 @@ Welcome to the MyMediaRenamer wiki!
 
 ## Tags
 ```
-<tag option0=value0 option1=value1 option2=value2 ...>
+<tag option0="value0" option1="value1" option2="value2" ...>
 ```
 
 
